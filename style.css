@@ -328,7 +328,9 @@ section { padding: var(--section-pad) 0; position: relative; }
    independently expandable via a + icon. Capability lists stay hidden
    until expanded, which is what keeps this section short by default.
 ------------------------------------------------------------------------- */
-.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); gap: 1.1rem; align-items: start; }
+/* Two wide columns: titles fit on one line and the opened card's tags wrap
+   into neat rows instead of a tall one-per-line stack. */
+.services-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.1rem; align-items: start; }
 
 .service-card {
   background: var(--surface);
@@ -536,6 +538,7 @@ section { padding: var(--section-pad) 0; position: relative; }
 .insight-body h3 { font-size: 0.98rem; margin-bottom: 0.4rem; }
 .insight-body p { font-size: 0.85rem; margin-bottom: 0.6rem; }
 .insight-link { font-size: 0.84rem; font-weight: 600; color: var(--primary); }
+.insight-link.is-soon { color: var(--text-muted); font-weight: 500; font-style: italic; }
 
 /* -------------------------------------------------------------------------
    12. CONTACT
@@ -543,7 +546,11 @@ section { padding: var(--section-pad) 0; position: relative; }
 .contact-wrap { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 2.5rem; align-items: start; }
 .contact-info h2 { margin-bottom: 0.8rem; }
 .contact-info p { margin-bottom: 1.5rem; }
+.contact-info { min-width: 0; }
 .contact-detail { display: flex; align-items: flex-start; gap: 0.85rem; margin-bottom: 1.1rem; }
+.contact-detail > div { min-width: 0; overflow-wrap: anywhere; }
+.contact-detail a:hover { color: var(--secondary); }
+[hidden] { display: none !important; }
 .contact-detail svg { width: 19px; height: 19px; stroke: var(--secondary); margin-top: 0.15rem; flex-shrink: 0; }
 .contact-detail strong { display: block; font-size: 0.82rem; color: var(--text-muted); font-weight: 500; }
 .contact-detail span, .contact-detail a { font-weight: 600; color: var(--primary); }
@@ -629,7 +636,8 @@ section { padding: var(--section-pad) 0; position: relative; }
 
 @media (max-width: 860px) {
   .hero .container { grid-template-columns: 1fr; }
-  .hero-visual { max-width: 300px; margin: 0 auto; order: -1; }
+  /* Headline first on tablets/phones; the graphic sits below it, smaller */
+  .hero-visual { max-width: 220px; margin: 0.5rem auto 0; }
   :root { --section-pad: 3.4rem; }
 }
 
@@ -655,5 +663,7 @@ section { padding: var(--section-pad) 0; position: relative; }
 }
 
 @media (max-width: 480px) {
+  .hero { padding-top: 6.5rem; }
+  .hero-visual { display: none; }
   .hero-actions { flex-direction: column; align-items: stretch; }
 }

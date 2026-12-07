@@ -9,7 +9,7 @@
 // =============================
 const CONFIG = {
   companyName: "SR-ONE Consultancy",
-  contactEmail: "sharvanpandey81@gmail.com",
+  contactEmail: "sroneconsultancy@gmail.com",
 
   // PASTE YOUR GOOGLE APPS SCRIPT WEB APP URL HERE.
   // See /google-apps-script/Code.gs and the README for full setup steps.
@@ -391,14 +391,35 @@ function initLegalOverlays() {
 /* -------------------------------------------------------------------------
    SOCIAL LINKS
 ------------------------------------------------------------------------- */
+// Fills both the footer links and the contact-section icons from CONFIG.
+// A network still set to "#" (or empty) is hidden, so visitors never click
+// a link that goes nowhere. Paste a real profile URL in CONFIG to show it.
 function initSocialLinks() {
-  const map = {
-    footerLinkedIn: CONFIG.socialLinks.linkedin,
-    footerInstagram: CONFIG.socialLinks.instagram,
-    footerFacebook: CONFIG.socialLinks.facebook,
+  const networks = {
+    linkedin: { footerId: "footerLinkedIn", label: "LinkedIn" },
+    instagram: { footerId: "footerInstagram", label: "Instagram" },
+    facebook: { footerId: "footerFacebook", label: "Facebook" },
   };
-  Object.entries(map).forEach(([id, url]) => {
-    const el = document.getElementById(id);
-    if (el && url) el.setAttribute("href", url);
+  let shown = 0;
+  Object.entries(networks).forEach(([key, { footerId, label }]) => {
+    const url = (CONFIG.socialLinks[key] || "").trim();
+    const live = url && url !== "#";
+    const links = [
+      document.getElementById(footerId),
+      document.querySelector(`.social-row a[aria-label="SR-ONE on ${label}"]`),
+    ].filter(Boolean);
+    links.forEach((el) => {
+      const item = el.closest("li") || el;
+      if (live) {
+        el.setAttribute("href", url);
+        el.setAttribute("target", "_blank");
+        el.setAttribute("rel", "noopener");
+      } else {
+        item.hidden = true;
+      }
+    });
+    if (live) shown++;
   });
+  const row = document.querySelector(".social-row");
+  if (row && !shown) row.hidden = true;
 }
