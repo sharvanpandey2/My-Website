@@ -35,7 +35,44 @@ document.addEventListener("DOMContentLoaded", () => {
   initContactForm();
   initLegalOverlays();
   initSocialLinks();
+  initClientsMarquee();
 });
+
+/* -------------------------------------------------------------------------
+   CLIENTS MARQUEE — repeats the client tiles until one "half" of the track
+   is wider than the screen, then doubles it, so sliding by -50% loops with
+   no visible gap however many clients there are. Speed stays constant.
+------------------------------------------------------------------------- */
+function initClientsMarquee() {
+  const marquee = document.querySelector("[data-clients-marquee]");
+  const track = marquee && marquee.querySelector(".clients-track");
+  if (!track) return;
+  const originals = [...track.children];
+  if (!originals.length) return;
+
+  const cloneSet = () =>
+    originals.forEach((li) => {
+      const copy = li.cloneNode(true);
+      copy.setAttribute("aria-hidden", "true");
+      track.appendChild(copy);
+    });
+
+  // Build the first half: repeat until it's at least as wide as the screen
+  let guard = 0;
+  while (track.scrollWidth < window.innerWidth + 200 && guard++ < 20) cloneSet();
+
+  // Second half: an exact copy of the first
+  const firstHalf = [...track.children];
+  firstHalf.forEach((li) => {
+    const copy = li.cloneNode(true);
+    copy.setAttribute("aria-hidden", "true");
+    track.appendChild(copy);
+  });
+
+  const PX_PER_SECOND = 45;
+  const halfWidth = track.scrollWidth / 2;
+  track.style.setProperty("--clients-duration", `${Math.round(halfWidth / PX_PER_SECOND)}s`);
+}
 
 /* -------------------------------------------------------------------------
    NAVBAR

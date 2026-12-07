@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="80" viewBox="0 0 200 80" role="img" aria-label="Client logo in progress">
+  <!-- Placeholder shown until a client's real logo is added.
+       Replace a tile's src="clients/in-progress.svg" with the client's logo file. -->
+  <rect x="1" y="1" width="198" height="78" rx="10" fill="#F7F6F3" stroke="#C9C4B8" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <g transform="translate(26 22)">
+    <rect x="0" y="4" width="32" height="28" rx="5" fill="none" stroke="#1F7A6C" stroke-width="2"/>
+    <circle cx="10" cy="13" r="3.2" fill="#E8A33D"/>
+    <path d="M2 28 L12 19 L19 25 L24 21 L30 28" fill="none" stroke="#1F7A6C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <text x="68" y="38" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#0B1B2B">In progress</text>
+  <text x="68" y="55" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#5B6472" textLength="112" lengthAdjust="spacingAndGlyphs">LOGO COMING SOON</text>
+</svg>

@@ -42,7 +42,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <!-- Bump ?v= whenever style.css or script.js changes, so browsers fetch the new file -->
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 
 <!-- ================================================================
      STRUCTURED DATA (JSON-LD) — helps Google understand this is a
@@ -509,6 +509,26 @@
 </section>
 
 <!-- =====================================================================
+     CLIENTS & PARTNERS — a continuously scrolling strip of logos only.
+     TO ADD A CLIENT LOGO: put the logo file in the /clients folder, then
+     change one tile's  src="clients/in-progress.svg"  to your file
+     (e.g. src="clients/acme.png") and set alt="Acme".
+     Add or remove <li> tiles freely: script.js repeats them as many times
+     as needed so the loop never shows a gap.
+===================================================================== -->
+<section class="clients-band" id="clients" aria-label="Clients and partners">
+  <div class="clients-marquee" data-clients-marquee>
+    <ul class="clients-track">
+      <li class="client-tile"><img src="clients/in-progress.svg" alt="Client logo in progress" width="200" height="80"></li>
+      <li class="client-tile"><img src="clients/in-progress.svg" alt="Client logo in progress" width="200" height="80"></li>
+      <li class="client-tile"><img src="clients/in-progress.svg" alt="Client logo in progress" width="200" height="80"></li>
+      <li class="client-tile"><img src="clients/in-progress.svg" alt="Client logo in progress" width="200" height="80"></li>
+      <li class="client-tile"><img src="clients/in-progress.svg" alt="Client logo in progress" width="200" height="80"></li>
+    </ul>
+  </div>
+</section>
+
+<!-- =====================================================================
      ABOUT + INDUSTRIES — merged into one compact section.
      EDIT ABOUT TEXT AND INDUSTRIES HERE.
 ===================================================================== -->
@@ -833,6 +853,6 @@ END OF HIDDEN INSIGHTS SECTION -->
   </div>
 </div>
 
-<script src="script.js?v=2"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>

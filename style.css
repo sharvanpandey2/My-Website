@@ -502,6 +502,56 @@ section { padding: var(--section-pad) 0; position: relative; }
 .testimonial-dot.active { background: var(--secondary); transform: scale(1.3); }
 
 /* -------------------------------------------------------------------------
+   9b. CLIENTS & PARTNERS — slim dark band with a scrolling strip of logo
+   cards only. The track holds two identical halves (built by script.js)
+   and slides by -50%, so the loop is seamless. Hover pauses it.
+------------------------------------------------------------------------- */
+.clients-band {
+  background: var(--primary);
+  padding: 1.8rem 0;
+  overflow: hidden;
+  isolation: isolate;
+}
+.clients-band::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background:
+    radial-gradient(380px circle at 92% 0%, rgba(232, 163, 61, 0.18), transparent 60%),
+    radial-gradient(420px circle at 4% 100%, rgba(31, 122, 108, 0.26), transparent 60%);
+}
+
+.clients-marquee {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+.clients-track {
+  display: flex; align-items: center; width: max-content; padding: 0.35rem 0;
+  animation: clients-scroll var(--clients-duration, 30s) linear infinite;
+}
+.clients-marquee:hover .clients-track,
+.clients-marquee:focus-within .clients-track { animation-play-state: paused; }
+@keyframes clients-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* Each logo sits on a white card so any logo colour reads clearly */
+.client-tile {
+  flex-shrink: 0;
+  margin-right: 1.25rem; /* margin, not flex gap, keeps both halves exactly equal */
+  padding: 0.55rem;
+  background: #fff;
+  border-radius: var(--radius-md);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+.client-tile:hover { transform: translateY(-3px); box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28); }
+.client-tile img { display: block; width: 200px; height: 80px; object-fit: contain; }
+
+/* Reduced motion: no auto-scroll; let people swipe/scroll the row instead */
+@media (prefers-reduced-motion: reduce) {
+  .clients-marquee { overflow-x: auto; }
+  .clients-track { animation: none; }
+}
+
+/* -------------------------------------------------------------------------
    10. ABOUT + INDUSTRY CHIPS — merged into one compact section
 ------------------------------------------------------------------------- */
 .about-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: center; }
@@ -663,6 +713,7 @@ section { padding: var(--section-pad) 0; position: relative; }
 }
 
 @media (max-width: 480px) {
+  .client-tile img { width: 160px; height: 64px; }
   .hero { padding-top: 6.5rem; }
   .hero-visual { display: none; }
   .hero-actions { flex-direction: column; align-items: stretch; }
