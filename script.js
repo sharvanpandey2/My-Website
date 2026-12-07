@@ -9,7 +9,7 @@
 // =============================
 const CONFIG = {
   companyName: "SR-ONE Consultancy",
-  contactEmail: "sroneconsultancy@gmail.com",
+  contactEmail: "consultancysrone@gmail.com",
 
   // PASTE YOUR GOOGLE APPS SCRIPT WEB APP URL HERE.
   // See /google-apps-script/Code.gs and the README for full setup steps.
