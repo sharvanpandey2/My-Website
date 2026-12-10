@@ -1,8 +1,27 @@
 # SR-ONE Consultancy — robots.txt
-# Allows all search engine crawlers to index the entire site.
-# If the domain ever changes, update the Sitemap URL below.
+#
+# IMPORTANT, READ THIS BEFORE EDITING.
+# As of 10 December 2026 this file is NOT what visitors to
+# https://sroneconsultancy.com/robots.txt receive. Cloudflare sits in front of
+# GitHub Pages for this domain and is serving its own managed robots.txt instead
+# (the one with the "Content-Signal" lines that blocks AI training crawlers).
+# Changing this file therefore changes nothing on the live site until the
+# managed robots.txt feature is turned off in the Cloudflare dashboard, under
+# Settings > AI Crawl Control (or Security > Bots, depending on the plan).
+#
+# The managed file DOES allow Googlebot and DOES point at the correct sitemap,
+# so search indexing is not blocked. Nothing here is urgent. It is written down
+# because the next person to edit this file will otherwise spend an afternoon
+# wondering why their change had no effect.
 
 User-agent: *
 Allow: /
+
+# Build scripts and notes live in the repository, not on the site. They are
+# served by GitHub Pages anyway, so keep them out of the index.
+Disallow: /build_seo_pages.py
+Disallow: /_patch_home_schema.py
+Disallow: /SEO_CHECKLIST.md
+Disallow: /README.md
 
 Sitemap: https://sroneconsultancy.com/sitemap.xml

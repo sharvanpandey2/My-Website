@@ -9,13 +9,16 @@
      If the domain ever changes, update the
      canonical + og:url + JSON-LD "url" fields below to match.
      ================================================================ -->
-<title>SR-ONE Consultancy | Digital Marketing, Tech & Hotel Revenue Management</title>
-<meta name="description" content="SR-ONE Consultancy: digital marketing, technology solutions, IT & business staffing, and hotel revenue management & operations consulting that grows RevPAR and profitability.">
-<meta name="robots" content="index, follow">
+<!-- Keyword first, brand last. SR-ONE is a new name nobody searches for yet, so the
+     opening characters of the title are worth more spent on what we sell than on who
+     we are. Revisit this once the brand has search volume of its own. -->
+<title>Digital Marketing, Technology &amp; Staffing Consultancy | SR-ONE</title>
+<meta name="description" content="Digital marketing, technology consulting, IT staffing and hotel revenue management. SR-ONE Consultancy, based in India, works across 14 countries.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <link rel="canonical" href="https://sroneconsultancy.com/">
 
 <!-- Open Graph (Facebook, LinkedIn, WhatsApp previews) -->
-<meta property="og:title" content="SR-ONE Consultancy | Digital Marketing, Tech & Hotel Revenue Management">
+<meta property="og:title" content="Digital Marketing, Technology &amp; Staffing Consultancy | SR-ONE">
 <meta property="og:description" content="Digital marketing, technology, staffing, and hotel revenue management & operations consulting — one partner for growth.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sroneconsultancy.com/">
@@ -30,7 +33,7 @@
 
 <!-- Twitter/X Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="SR-ONE Consultancy | Digital Marketing, Tech & Hotel Revenue Management">
+<meta name="twitter:title" content="Digital Marketing, Technology &amp; Staffing Consultancy | SR-ONE">
 <meta name="twitter:description" content="Digital marketing, technology, staffing, and hotel revenue management & operations consulting — one partner for growth.">
 <meta name="twitter:image" content="https://sroneconsultancy.com/og-image.png">
 
@@ -42,7 +45,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <!-- Bump ?v= whenever style.css or script.js changes, so browsers fetch the new file -->
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 
 <!-- ================================================================
      STRUCTURED DATA (JSON-LD) — helps Google understand this is a
@@ -51,52 +54,40 @@
      here if they change; this does not affect the visible page.
      ================================================================ -->
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "SR-ONE Consultancy",
-  "url": "https://sroneconsultancy.com/",
-  "logo": "https://sroneconsultancy.com/srone-logo.svg",
-  "image": "https://sroneconsultancy.com/og-image.png",
-  "email": "consultancysrone@gmail.com",
-  "telephone": "+91-8577856681",
-  "description": "SR-ONE Consultancy provides digital marketing, technology solutions, manpower & staffing, and hotel revenue management & operations consulting.",
-  "areaServed": "IN",
-  "makesOffer": [
-    {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "Digital Marketing Consulting",
-        "description": "SEO, paid marketing, social media marketing, content strategy, marketing analytics, lead generation and conversion optimization."
-      }
-    },
-    {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "Technology Consulting",
-        "description": "Data & analytics, business intelligence, cloud solutions, automation, AI solutions, software development, and digital transformation."
-      }
-    },
-    {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "Manpower & Staffing Solutions",
-        "description": "IT staffing, contract staffing, permanent recruitment, and technology & digital marketing talent."
-      }
-    },
-    {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "Hotel Revenue Management & Operations Consulting",
-        "description": "Revenue management, RevPAR and ADR optimization, distribution and channel strategy, operations management, cost optimization, guest experience strategy, and hospitality staffing for hotels."
-      }
-    }
-  ]
-}
+{"@context":"https://schema.org","@graph":[
+  {"@type":"Organization",
+   "@id":"https://sroneconsultancy.com/#organization",
+   "name":"SR-ONE Consultancy",
+   "alternateName":"SR-ONE",
+   "url":"https://sroneconsultancy.com/",
+   "logo":{"@type":"ImageObject","url":"https://sroneconsultancy.com/srone-logo.svg"},
+   "image":"https://sroneconsultancy.com/og-image.png",
+   "email":"consultancysrone@gmail.com",
+   "telephone":"+91-8577856681",
+   "slogan":"People. Technology. Growth.",
+   "description":"SR-ONE Consultancy provides digital marketing, technology consulting, IT staffing and recruitment, and hotel revenue management and operations consulting.",
+   "areaServed":[{"@type":"Country","name":"India"},{"@type":"Country","name":"United States"},{"@type":"Country","name":"United Kingdom"},{"@type":"Country","name":"Ireland"},{"@type":"Country","name":"Germany"},{"@type":"Country","name":"Netherlands"},{"@type":"Country","name":"France"},{"@type":"Country","name":"Poland"},{"@type":"Country","name":"Thailand"},{"@type":"Country","name":"Singapore"},{"@type":"Country","name":"Japan"},{"@type":"Country","name":"Canada"},{"@type":"Country","name":"Australia"},{"@type":"Country","name":"United Arab Emirates"}],
+   "contactPoint":[{"@type":"ContactPoint","contactType":"sales","email":"consultancysrone@gmail.com","telephone":"+91-8577856681","availableLanguage":["English","Hindi"]}],
+   "sameAs":[]},
+  {"@type":"WebSite",
+   "@id":"https://sroneconsultancy.com/#website",
+   "url":"https://sroneconsultancy.com/",
+   "name":"SR-ONE Consultancy",
+   "inLanguage":"en",
+   "publisher":{"@id":"https://sroneconsultancy.com/#organization"}},
+  {"@type":"ProfessionalService",
+   "@id":"https://sroneconsultancy.com/#business",
+   "name":"SR-ONE Consultancy",
+   "url":"https://sroneconsultancy.com/",
+   "image":"https://sroneconsultancy.com/og-image.png",
+   "email":"consultancysrone@gmail.com",
+   "telephone":"+91-8577856681",
+   "priceRange":"$$",
+   "parentOrganization":{"@id":"https://sroneconsultancy.com/#organization"},
+   "description":"Digital marketing, technology consulting, IT staffing and hotel revenue management consulting for businesses in India and 13 other countries.",
+   "areaServed":[{"@type":"Country","name":"India"},{"@type":"Country","name":"United States"},{"@type":"Country","name":"United Kingdom"},{"@type":"Country","name":"Ireland"},{"@type":"Country","name":"Germany"},{"@type":"Country","name":"Netherlands"},{"@type":"Country","name":"France"},{"@type":"Country","name":"Poland"},{"@type":"Country","name":"Thailand"},{"@type":"Country","name":"Singapore"},{"@type":"Country","name":"Japan"},{"@type":"Country","name":"Canada"},{"@type":"Country","name":"Australia"},{"@type":"Country","name":"United Arab Emirates"}],
+   "makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Digital Marketing Consulting","url":"https://sroneconsultancy.com/digital-marketing/","description":"SEO, paid marketing, social media marketing, content strategy, marketing analytics, lead generation and conversion optimization."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Technology Consulting","url":"https://sroneconsultancy.com/technology-consulting/","description":"Data and analytics, business intelligence, cloud solutions, automation, AI solutions, software development and digital transformation."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"IT Staffing and Recruitment","url":"https://sroneconsultancy.com/it-staffing/","description":"IT staffing, contract staffing, permanent recruitment, staff augmentation and specialist technology and digital marketing talent."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Hotel Revenue Management Consulting","url":"https://sroneconsultancy.com/hotel-revenue-management/","description":"Hotel revenue management, RevPAR and ADR optimization, distribution and channel strategy, OTA and direct booking strategy, hotel operations and PMS/RMS."}}]}
+]}
 </script>
 </head>
 <body>
@@ -120,6 +111,10 @@
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
+    <!-- The four service pages are reached from the service cards below and from the
+         footer. They are deliberately NOT in this bar: the scroll-spy in script.js
+         assumes every nav link is an on-page anchor, and seven items wrap on a laptop. -->
+
 
     <div class="nav-actions" id="navActions">
       <a href="#contact" class="btn btn-outline">Let's Talk</a>
@@ -138,7 +133,12 @@
   <div class="container">
     <div class="hero-copy reveal">
       <span class="pill">Digital · Technology · Talent</span>
-      <h1><span class="line">People.</span><span class="line">Technology.</span><span class="line">Growth.</span></h1>
+      <!-- The three big words are the brand line and they stay. The fourth line exists
+           because an <h1> is the strongest on-page signal there is, and "People.
+           Technology. Growth." contains no term a buyer would ever type into Google.
+           It is inside the h1 deliberately, and it is visible: a keyword line hidden
+           with CSS is the kind of thing Google discounts and sometimes penalises. -->
+      <h1><span class="line">People.</span><span class="line">Technology.</span><span class="line">Growth.</span><span class="line h1-kw">Digital Marketing, Technology &amp; Staffing Consultancy</span></h1>
       <p>SR-ONE Consultancy helps businesses accelerate growth through digital marketing, technology solutions, hotel revenue management, and the right talent.</p>
       <div class="hero-actions">
         <a href="#contact" class="btn btn-primary">Let's Work Together</a>
@@ -241,7 +241,7 @@
               <span>Lead Generation</span>
               <span>Conversion Optimization</span>
             </div>
-            <a href="#contact" class="service-cta">Explore Digital Marketing
+            <a href="digital-marketing/" class="service-cta">Explore Digital Marketing
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
             </a>
           </div>
@@ -272,7 +272,7 @@
               <span>Technology Consulting</span>
               <span>Digital Transformation</span>
             </div>
-            <a href="#contact" class="service-cta">Explore Technology
+            <a href="technology-consulting/" class="service-cta">Explore Technology
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
             </a>
           </div>
@@ -302,7 +302,7 @@
               <span>Business & Professional Staffing</span>
               <span>Workforce Solutions</span>
             </div>
-            <a href="#contact" class="service-cta">Find the Right Talent
+            <a href="it-staffing/" class="service-cta">Find the Right Talent
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
             </a>
           </div>
@@ -334,7 +334,7 @@
               <span>Hospitality Staffing</span>
               <span>Property Technology (PMS/RMS)</span>
             </div>
-            <a href="#contact" class="service-cta">Explore Hotel Revenue Management
+            <a href="hotel-revenue-management/" class="service-cta">Explore Hotel Revenue Management
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
             </a>
           </div>
@@ -666,12 +666,6 @@ END OF HIDDEN INSIGHTS SECTION -->
           <a href="#" aria-label="SR-ONE on LinkedIn">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
           </a>
-          <a href="#" aria-label="SR-ONE on Instagram">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg>
-          </a>
-          <a href="#" aria-label="SR-ONE on Facebook">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
-          </a>
         </div>
       </div>
 
@@ -800,10 +794,10 @@ END OF HIDDEN INSIGHTS SECTION -->
       <div class="footer-col">
         <h4>Services</h4>
         <ul>
-          <li><a href="#services">Digital Marketing</a></li>
-          <li><a href="#services">Technology Solutions</a></li>
-          <li><a href="#services">Manpower / Staffing</a></li>
-          <li><a href="#services">Hospitality Consulting</a></li>
+          <li><a href="digital-marketing/">Digital Marketing</a></li>
+          <li><a href="technology-consulting/">Technology Solutions</a></li>
+          <li><a href="it-staffing/">IT Staffing &amp; Recruitment</a></li>
+          <li><a href="hotel-revenue-management/">Hotel Revenue Management</a></li>
         </ul>
       </div>
 
@@ -813,8 +807,6 @@ END OF HIDDEN INSIGHTS SECTION -->
           <li><a href="mailto:consultancysrone@gmail.com">consultancysrone@gmail.com</a></li>
           <li><a href="tel:+918577856681">+91 85778 56681</a></li>
           <li><a href="#" id="footerLinkedIn">LinkedIn</a></li>
-          <li><a href="#" id="footerInstagram">Instagram</a></li>
-          <li><a href="#" id="footerFacebook">Facebook</a></li>
         </ul>
       </div>
     </div>
@@ -853,6 +845,6 @@ END OF HIDDEN INSIGHTS SECTION -->
   </div>
 </div>
 
-<script src="script.js?v=3"></script>
+<script src="script.js?v=4"></script>
 </body>
 </html>

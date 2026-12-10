@@ -16,10 +16,14 @@ const CONFIG = {
   googleScriptUrl: "https://script.google.com/macros/s/AKfycby0tOztxhoJY7dehSwgyyPnvn6iW0rcvD-aPgOl6UCQ_WPn0tOJD-peYKJ-lk3jvRHo/exec",
 
   // EDIT SOCIAL LINKS HERE — used by the footer icon links.
+  //
+  // PASTE THE LINKEDIN COMPANY PAGE URL BELOW. Until it is a real URL, the link stays
+  // hidden (initSocialLinks does that), which is correct — a link to "#" is worse than
+  // no link. It is also the one entry Google reads as a sameAs signal, and a LinkedIn
+  // company page is usually the fastest route to getting a brand-new domain crawled,
+  // so this is worth filling in before anything else on the SEO checklist.
   socialLinks: {
     linkedin: "#",
-    instagram: "#",
-    facebook: "#",
   },
 };
 
@@ -405,6 +409,13 @@ function initLegalOverlays() {
   const openPrivacy = document.getElementById("openPrivacy");
   const openTerms = document.getElementById("openTerms");
 
+  // The overlay markup only exists on the home page. The service pages added on
+  // 10 December load this same script, so without this guard the two loops below
+  // threw on a null overlay — and because initLegalOverlays runs BEFORE
+  // initSocialLinks and initClientsMarquee, the throw took those down with it.
+  // Returning early is the whole fix; the home page is unaffected.
+  if (!privacyOverlay || !termsOverlay) return;
+
   const open = (overlay) => (e) => {
     e.preventDefault();
     overlay.classList.add("show");
@@ -432,10 +443,11 @@ function initLegalOverlays() {
 // A network still set to "#" (or empty) is hidden, so visitors never click
 // a link that goes nowhere. Paste a real profile URL in CONFIG to show it.
 function initSocialLinks() {
+  // LinkedIn only. The Instagram and Facebook placeholders were removed from the
+  // markup on 10 December: SR-ONE has no profiles on either, and three links to "#"
+  // in a footer reads as an unfinished site to a visitor and to a crawler.
   const networks = {
     linkedin: { footerId: "footerLinkedIn", label: "LinkedIn" },
-    instagram: { footerId: "footerInstagram", label: "Instagram" },
-    facebook: { footerId: "footerFacebook", label: "Facebook" },
   };
   let shown = 0;
   Object.entries(networks).forEach(([key, { footerId, label }]) => {

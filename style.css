@@ -718,3 +718,129 @@ section { padding: var(--section-pad) 0; position: relative; }
   .hero-visual { display: none; }
   .hero-actions { flex-direction: column; align-items: stretch; }
 }
+
+/* -------------------------------------------------------------------------
+   16. SERVICE LANDING PAGES  (/digital-marketing/, /technology-consulting/,
+       /it-staffing/, /hotel-revenue-management/)
+
+   Added 10 December 2026 alongside build_seo_pages.py. These four pages exist
+   so the site has more than one thing to rank for; a single-page site can win
+   roughly one query. They reuse the home page's navbar, buttons, .section-head,
+   .why-card and footer unchanged, so there is one design system and not two.
+   Only the shapes the home page does not already have are defined here.
+------------------------------------------------------------------------- */
+
+/* Dark hero, same treatment as .hero so the transparent navbar reads correctly
+   over it and turns light on scroll exactly as it does on the home page. */
+.svc-hero {
+  position: relative;
+  padding-top: 8.5rem;
+  padding-bottom: 4.5rem;
+  background: var(--primary);
+  color: #fff;
+  overflow: hidden;
+  isolation: isolate;
+}
+.svc-hero::before {
+  content: "";
+  position: absolute; inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+  background-size: 22px 22px;
+  z-index: -1;
+}
+.svc-hero .container { max-width: 880px; }
+.svc-hero .pill { margin-bottom: 1rem; background: rgba(232, 163, 61, 0.16); color: var(--accent); }
+.svc-hero h1 { color: #fff; margin-bottom: 1rem; font-size: clamp(1.9rem, 4vw, 2.9rem); line-height: 1.14; }
+.svc-lead { font-size: 1.06rem; color: rgba(247, 246, 243, 0.78); max-width: 62ch; margin-bottom: 1.7rem; }
+.svc-hero .hero-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+
+.breadcrumb { font-size: 0.82rem; margin-bottom: 1.1rem; color: rgba(247, 246, 243, 0.55); }
+.breadcrumb a { color: rgba(247, 246, 243, 0.78); }
+.breadcrumb a:hover { color: var(--accent); }
+.breadcrumb span { margin: 0 0.35rem; }
+
+/* Reading column. 68ch is the point past which line length starts costing
+   comprehension, and these pages are meant to be read, not skimmed. */
+.svc-body { max-width: 780px; }
+.svc-block { margin-bottom: 2.4rem; }
+.svc-block:last-child { margin-bottom: 0; }
+.svc-block h2 { font-size: clamp(1.25rem, 2.4vw, 1.6rem); margin-bottom: 0.7rem; }
+.svc-block p { color: var(--text-muted); margin-bottom: 0.85rem; max-width: 68ch; }
+.svc-block p:last-child { margin-bottom: 0; }
+
+/* Eight scope cards sit 4-up rather than the home page's 3-up, so the last
+   row is full instead of leaving two cards stranded. */
+#included .why-grid { grid-template-columns: repeat(4, 1fr); }
+
+.faq-list { display: grid; gap: 0.6rem; }
+.faq-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.95rem 1.1rem;
+}
+.faq-item summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  list-style: none;
+  position: relative;
+  padding-right: 1.8rem;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: "+";
+  position: absolute; right: 0; top: -2px;
+  font-size: 1.3rem; line-height: 1; color: var(--secondary);
+  transition: transform var(--transition);
+}
+.faq-item[open] summary::after { content: "\2013"; }
+.faq-item p { margin: 0.7rem 0 0; color: var(--text-muted); font-size: 0.93rem; max-width: 68ch; }
+
+.svc-crosslinks { display: flex; flex-wrap: wrap; gap: 0.7rem; list-style: none; padding: 0; }
+.svc-crosslinks a {
+  display: inline-block;
+  padding: 0.6rem 1.1rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  font-weight: 500;
+  font-size: 0.92rem;
+  transition: border-color var(--transition), color var(--transition);
+}
+.svc-crosslinks a:hover { border-color: var(--secondary); color: var(--secondary); }
+
+.svc-cta { background: var(--primary); color: #fff; text-align: center; }
+.svc-cta h2 { color: #fff; margin-bottom: 0.6rem; }
+.svc-cta p { color: rgba(247, 246, 243, 0.72); max-width: 58ch; margin: 0 auto 1.5rem; }
+.svc-cta .hero-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.8rem; }
+.svc-cta .btn-outline,
+/* The service hero is dark, so the outline button needs the same light treatment the
+   home hero gives it (.hero .btn-outline). Without this the label renders in --primary
+   navy on a navy background and the button looks empty. */
+.svc-hero .btn-outline { border-color: rgba(255, 255, 255, 0.32); color: #fff; }
+.svc-cta .btn-outline:hover,
+.svc-hero .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+
+@media (max-width: 980px) {
+  #included .why-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .svc-hero { padding-top: 7rem; }
+  #included .why-grid { grid-template-columns: 1fr; }
+  .svc-crosslinks a { width: 100%; text-align: center; }
+}
+
+/* The keyword line inside the hero <h1>. Visibly smaller than the three brand words
+   so the design still reads as "People. Technology. Growth.", but real text at a
+   real size -- not a hidden keyword stuffing trick. */
+.hero-copy h1 .h1-kw {
+  display: block;
+  margin-top: 0.75rem;
+  font-family: var(--font-body);
+  font-size: clamp(0.95rem, 1.6vw, 1.12rem);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--accent);
+}
