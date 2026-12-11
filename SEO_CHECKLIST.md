@@ -1,6 +1,31 @@
-# SR-ONE SEO — what is done, and what only you can do
+# SR-ONE SEO: what is done, and what only you can do
 
-Written 10 December 2026.
+Written 10 December 2026. Final status updated 11 December 2026.
+
+---
+
+## Status at 11 December 2026
+
+| Item | Status | What is left |
+|---|---|---|
+| On-page SEO: six service pages, keyword titles and H1s, schema, sitemap (7 URLs) | **Live** | Nothing |
+| Google Search Console: domain verified, sitemap submitted, indexing requested for all 7 pages | **Done** | Check the Pages and Performance reports in 1–2 weeks |
+| Bing Webmaster Tools (imported from Search Console) | **Done** | Nothing |
+| IndexNow: key file live, all 7 URLs submitted | **Done** | Run `python _indexnow.py` after each new page or article |
+| Google Business Profile: SR-ONE Consultancy, 5 categories, 8 services, description, service areas India / US / UK / Netherlands, no public address | **Created, not visible** | **Verify it.** Search "my business" as consultancysrone@gmail.com, then Get verified. Add your logo and opening hours. |
+| LinkedIn company page | On hold | Sign in to LinkedIn (code to consultancysrone@gmail.com), create the page, send the URL so it can go into `script.js` (footer) and the schema `sameAs` |
+| Clutch | Saved at step 4 of 5 | Add a ZIP code and street address, then choose service lines. Clutch validates locations in 7–10 business days. |
+| GoodFirms | Sign-up form partly filled | Your name and a password, then confirm the email |
+| Sortlist | Blocked by Cloudflare in the built-in browser | Sign up in your own browser |
+| JustDial, Sulekha | Not started | Phone code (OTP) sent to +91 85778 56681 |
+| Articles (one every 2 weeks) | Not started | Titles are listed in the audit report |
+| Real case studies to replace the "Demo" ones | Not started | One or two real projects |
+
+All directory text (tagline, descriptions, service split, rate, founding year) is in
+`D:\sroneconsultancy-seo\Directory_Listing_Kit.md`. The full audit and keyword map are in
+`D:\sroneconsultancy-seo\SEO_Audit_and_Plan_2026-12-11.md`.
+
+**Do these next, in order:** verify the Business Profile, then finish Clutch and GoodFirms, then publish the first article.
 
 ---
 
