@@ -135,10 +135,12 @@ PAGES = [
     {
         "slug": "technology-consulting",
         "kw": "Technology Consulting",
-        "title": "Technology Consulting | Data, Cloud & AI | SR-ONE",
-        "desc": ("Technology consulting for data and analytics, business intelligence, "
-                 "cloud, automation, AI and custom software. India-based, working "
-                 "across 14 countries."),
+        # Retitled 11 December 2026 to cloud, automation and software: data/BI and AI now
+        # have their own pages, and two pages chasing the same query split its ranking.
+        "title": "Technology Consulting | Cloud, Automation & Software | SR-ONE",
+        "desc": ("Technology consulting for cloud solutions, process automation, custom "
+                 "software and digital transformation. India-based, working across "
+                 "14 countries."),
         "h1": "Technology Consulting That Removes Friction Instead of Adding Tools",
         "eyebrow": "Technology Solutions",
         "intro": (
@@ -201,6 +203,168 @@ PAGES = [
              "Yes, for defined tasks with a measurable baseline. We do not take on open "
              "ended 'AI strategy' work, because without a task to improve there is nothing "
              "to evaluate the result against."),
+        ],
+    },
+    {
+        # Added 11 December 2026. Power BI and data analytics are what SR-ONE most wants to
+        # sell into the US, UK and Netherlands, and before this page the only mention of them
+        # was two tags inside the Technology card. "Power BI consulting" and "hire Power BI
+        # developer India" are narrow, commercial queries a new domain can realistically win;
+        # "data analytics" on its own is not.
+        "slug": "power-bi-data-analytics",
+        "kw": "Power BI Consulting and Data Analytics",
+        "title": "Power BI Consulting & Dashboard Development | SR-ONE",
+        "desc": ("Power BI consulting and dashboard development: data modelling, DAX "
+                 "and reporting automation for teams in the US, UK, Netherlands and "
+                 "India."),
+        "h1": "Power BI Consulting and Dashboard Development for Decisions, Not Decoration",
+        "eyebrow": "Data Analytics & Power BI",
+        "intro": (
+            "SR-ONE provides Power BI consulting and data analytics services to businesses "
+            "that already have the data but cannot get a straight answer out of it. We build "
+            "Power BI dashboards around the decisions your managers make every week, on a "
+            "data model the finance team, sales team and leadership all agree on, so the "
+            "meeting is about what to do next rather than whose number is right."),
+        "sections": [
+            ("Power BI dashboard development", [
+                "A useful dashboard answers a small number of questions well. We start by "
+                "agreeing those questions with the people who will use the report, then "
+                "design pages around them: headline measures first, the drill-down that "
+                "explains them second, and nothing on the canvas that nobody will act on.",
+                "Typical builds include sales and pipeline reporting, finance and management "
+                "accounts, marketing performance, operations and inventory, and HR and "
+                "workforce dashboards. Each one is built to be read on a laptop in a meeting "
+                "and on a phone between meetings."]),
+            ("Data modelling, DAX and Power Query", [
+                "Most slow or untrustworthy Power BI reports have the same cause: a weak data "
+                "model underneath. We design star-schema models, write DAX measures that are "
+                "documented and testable, and move transformation logic into Power Query or "
+                "upstream into the warehouse where it belongs.",
+                "If you already have reports that take a minute to load or give different "
+                "totals on different pages, a model review is usually the fastest fix "
+                "available, and it is often a short, fixed-scope piece of work."]),
+            ("Data analytics and reporting automation", [
+                "Connecting the sources your business actually runs on: Excel and SharePoint, "
+                "SQL Server, Azure, Google Sheets, CRM and ERP systems, marketing platforms and "
+                "flat-file exports. We automate the refresh so the weekly report stops being "
+                "someone's Monday morning.",
+                "Where Power BI is not the right tool for a question, such as a one-off "
+                "analysis or a statistical model, we will do the analysis directly and tell "
+                "you so rather than force it into a dashboard."]),
+            ("Offshore Power BI developers for teams in the US, UK and Netherlands", [
+                "SR-ONE is based in India and works with clients in the United States, the "
+                "United Kingdom, the Netherlands and across Europe. A dedicated Power BI "
+                "developer or analyst can work as part of your team, with overlap hours "
+                "agreed for your timezone, at a lower cost than a local contractor and "
+                "without the overhead of a permanent hire.",
+                "Governance comes with it: workspace structure, row-level security, "
+                "deployment pipelines and a handover your own team can maintain."]),
+        ],
+        "includes": [
+            ("Power BI Dashboards", "Report design around the decisions your team makes each week."),
+            ("Data Modelling", "Star-schema models that keep reports fast and totals consistent."),
+            ("DAX & Power Query", "Documented measures and transformations your team can maintain."),
+            ("Data Integration", "Excel, SQL, Azure, CRM, ERP and marketing platform sources."),
+            ("Reporting Automation", "Scheduled refresh that replaces manual weekly reporting."),
+            ("Power BI Audit", "A review of existing reports that are slow or disagree with each other."),
+            ("Governance & Security", "Workspaces, row-level security and deployment pipelines."),
+            ("Dedicated Power BI Developer", "An offshore developer working to your timezone."),
+        ],
+        "faqs": [
+            ("What does a Power BI consultant do?",
+             "A Power BI consultant works out which questions a business needs its reporting "
+             "to answer, connects and models the data behind them, and builds the dashboards. "
+             "Good consulting also covers data quality, security and a handover, so the "
+             "reports keep working after the consultant leaves."),
+            ("Can you fix our existing Power BI reports?",
+             "Yes. Many engagements start with reports that are slow, hard to maintain, or "
+             "show different numbers on different pages. We review the data model, DAX and "
+             "refresh setup, then fix the causes rather than rebuild everything from scratch."),
+            ("Do you work with clients in the US, UK and Netherlands?",
+             "Yes. SR-ONE is based in India and works remotely with clients across " +
+             COUNTRY_PROSE + ", with overlap hours agreed for your timezone."),
+            ("Can we hire a dedicated Power BI developer?",
+             "Yes. You can engage a dedicated Power BI developer or data analyst on a monthly "
+             "basis, working inside your team and tools, or commission a fixed-scope project "
+             "such as a set of dashboards or a model rebuild."),
+            ("Do you work with tools other than Power BI?",
+             "Yes, including Excel, SQL, Azure data services, Looker Studio and Python for "
+             "analysis. Power BI is our main reporting tool because most of our clients "
+             "already pay for it through Microsoft 365."),
+        ],
+    },
+    {
+        # Added 11 December 2026. "AI consulting services for small business" and "AI
+        # automation" came up repeatedly in Google's own suggestions; the generic head term
+        # "AI consulting" is owned by large firms and is not a realistic target.
+        "slug": "ai-automation-consulting",
+        "kw": "AI Consulting and Automation",
+        "title": "AI Consulting & Automation Services for SMBs | SR-ONE",
+        "desc": ("AI consulting and automation for small and mid-sized businesses: "
+                 "document processing, AI assistants and workflow automation. US, UK, "
+                 "Netherlands, India."),
+        "h1": "AI Consulting and Automation Services With a Measurable Result",
+        "eyebrow": "AI Services",
+        "intro": (
+            "SR-ONE provides AI consulting and automation services to small and mid-sized "
+            "businesses that want AI to take work off their team, not add another tool to "
+            "manage. We start from a specific task that costs you time or money today, "
+            "measure how it is done now, and only then decide whether AI, simple automation "
+            "or neither is the right answer."),
+        "sections": [
+            ("AI automation for everyday business processes", [
+                "The best first AI projects are dull ones: reading invoices, purchase orders "
+                "and forms; sorting and routing incoming email; summarising long documents; "
+                "drafting first replies for a person to check. Each has a clear before and "
+                "after, which is what makes the result measurable.",
+                "We build these into the tools your team already uses, such as Microsoft 365, "
+                "Google Workspace, your CRM or a shared inbox, so nobody has to learn a new "
+                "system to benefit."]),
+            ("AI assistants grounded in your own content", [
+                "Internal assistants that answer questions from your own policies, product "
+                "documentation or knowledge base, and customer-facing assistants that hand "
+                "over to a person when they reach the limit of what they know. Answers are "
+                "grounded in your content and cite where they came from."]),
+            ("AI strategy that starts with a task, not a slide", [
+                "If you are not sure where AI would help, we run a short assessment: which "
+                "processes take the most hours, which of those are a good fit for current AI "
+                "tools, what each would cost to build and run, and what it would save. You "
+                "get a ranked shortlist, not a vision statement.",
+                "We will also tell you where a rules-based automation would do the job more "
+                "cheaply and predictably than a model, which is more often than most AI "
+                "vendors admit."]),
+            ("Data, privacy and AI readiness", [
+                "AI is only as useful as the data it can reach. We connect it to your systems "
+                "with sensible access controls, keep personal and confidential data handling "
+                "in line with the rules that apply to you, including GDPR for UK and EU "
+                "clients, and put basic monitoring in place so you can see what it is doing."]),
+        ],
+        "includes": [
+            ("AI Opportunity Assessment", "A ranked list of tasks worth automating, with cost and saving."),
+            ("Document Processing", "Extracting data from invoices, forms, contracts and email."),
+            ("AI Assistants", "Internal and customer assistants grounded in your own content."),
+            ("Workflow Automation", "Connecting AI steps into Microsoft 365, Google Workspace and CRM."),
+            ("AI for Analytics", "Natural-language questions over your reporting and data."),
+            ("AI-Ready Data", "Cleaning and structuring the data an AI system depends on."),
+            ("Privacy & Governance", "Access control, GDPR-aware data handling and monitoring."),
+            ("Training & Handover", "Your team trained to run and adjust what we build."),
+        ],
+        "faqs": [
+            ("What does an AI consultant do for a small business?",
+             "An AI consultant identifies which tasks in your business AI can realistically "
+             "speed up, builds and tests the solution, and connects it to the tools you "
+             "already use. The useful ones also tell you when AI is not the right answer."),
+            ("How do we know if an AI project is worth it?",
+             "Measure the task first: how long it takes, how often, and how many errors it "
+             "produces. That baseline is what the AI solution is judged against. Without it "
+             "there is no way to tell whether the project paid for itself."),
+            ("Is our data safe if we use AI?",
+             "It can be, with the right setup. We use business-grade AI services that do not "
+             "train on your data, restrict what the system can access, and design data "
+             "handling around the regulations that apply to you, such as GDPR."),
+            ("Do you work with businesses in the US, UK and Netherlands?",
+             "Yes. SR-ONE is based in India and works remotely with clients across " +
+             COUNTRY_PROSE + "."),
         ],
     },
     {
@@ -345,8 +509,8 @@ PAGES = [
 ]
 
 SLUGS = {p["slug"]: p for p in PAGES}
-NAV_ORDER = ["digital-marketing", "technology-consulting", "it-staffing",
-             "hotel-revenue-management"]
+NAV_ORDER = ["power-bi-data-analytics", "ai-automation-consulting", "digital-marketing",
+             "technology-consulting", "it-staffing", "hotel-revenue-management"]
 
 
 # ---------------------------------------------------------------------------------------
@@ -466,7 +630,7 @@ TEMPLATE = """<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=4">
+<link rel="stylesheet" href="../style.css?v=5">
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -499,9 +663,11 @@ TEMPLATE = """<!DOCTYPE html>
       <!-- Short labels on purpose: six full service names wrap the bar on a laptop.
            The keyword-rich anchor text Google reads lives in the footer and in the
            cross-links at the foot of every page, where there is room for it. -->
-      <a href="../">Home</a>
+      <!-- Home is the logo; Technology is in the footer and cross-links. Both left the
+           bar on 11 December to make room for Power BI and AI without wrapping. -->
+      <a href="../power-bi-data-analytics/">Power BI</a>
+      <a href="../ai-automation-consulting/">AI</a>
       <a href="../digital-marketing/">Marketing</a>
-      <a href="../technology-consulting/">Technology</a>
       <a href="../it-staffing/">Staffing</a>
       <a href="../hotel-revenue-management/">Hotels</a>
       <a href="../#contact">Contact</a>
@@ -618,6 +784,8 @@ TEMPLATE = """<!DOCTYPE html>
       <div class="footer-col">
         <h4>Services</h4>
         <ul>
+          <li><a href="../power-bi-data-analytics/">Power BI &amp; Data Analytics</a></li>
+          <li><a href="../ai-automation-consulting/">AI Consulting &amp; Automation</a></li>
           <li><a href="../digital-marketing/">Digital Marketing</a></li>
           <li><a href="../technology-consulting/">Technology Solutions</a></li>
           <li><a href="../it-staffing/">IT Staffing &amp; Recruitment</a></li>

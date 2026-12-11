@@ -149,3 +149,9 @@ expandable result in Google):
 
 If nothing is indexed two weeks after you request indexing, tell me and I will look at it
 again. That would mean something is wrong rather than something is slow.
+
+---
+
+## 11 December 2026 update
+
+Two more pages were added: `/power-bi-data-analytics/` and `/ai-automation-consulting/`. That makes six service pages, and the sitemap now has 7 URLs. Request indexing for all of them in step 1 above. The Technology page was retitled to cloud, automation and software, so it does not compete with them. The full audit and keyword map are in `D:\sroneconsultancy-seo\SEO_Audit_and_Plan_2026-12-11.md`.

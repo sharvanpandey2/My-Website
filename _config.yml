@@ -1,0 +1,9 @@
+# GitHub Pages builds this site with Jekyll. Without this list it also publishes the
+# working files below as raw text (README.md was live at /README.md on 11 December 2026),
+# where Google can index them as thin pages. They stay in the repository, off the site.
+exclude:
+  - README.md
+  - SEO_CHECKLIST.md
+  - build_seo_pages.py
+  - _seo_check.py
+  - _patch_home_schema.py

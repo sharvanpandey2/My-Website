@@ -399,6 +399,8 @@ section { padding: var(--section-pad) 0; position: relative; }
 }
 .service-cta svg { width: 14px; height: 14px; transition: transform var(--transition); }
 .service-cta:hover svg { transform: translateX(4px); }
+.service-sublinks { font-size: 0.9rem; margin: 0 0 0.75rem; }
+.service-sublinks a { color: var(--accent-color, var(--secondary)); text-decoration: underline; text-underline-offset: 3px; }
 
 /* -------------------------------------------------------------------------
    8. APPROACH — one section, two tabs (Why SRONE / How We Work),
