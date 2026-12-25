@@ -45,8 +45,8 @@ COUNTRY_PROSE = ("India, the United States, the United Kingdom, Ireland, Germany
                  "Australia and the UAE")
 
 EMAIL = "consultancysrone@gmail.com"
-PHONE = "+91-8577856681"
-PHONE_HUMAN = "+91 85778 56681"
+PHONE = "+91-9696260564"
+PHONE_HUMAN = "+91 96962 60564"
 
 
 # ---------------------------------------------------------------------------------------
