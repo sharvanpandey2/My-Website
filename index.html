@@ -45,7 +45,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <!-- Bump ?v= whenever style.css or script.js changes, so browsers fetch the new file -->
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 
 <!-- ================================================================
      STRUCTURED DATA (JSON-LD) — helps Google understand this is a
@@ -58,7 +58,7 @@
   {"@type":"Organization",
    "@id":"https://sroneconsultancy.com/#organization",
    "name":"SR-ONE Consultancy",
-   "alternateName":"SR-ONE",
+   "alternateName":["SR-ONE","SR ONE","SR One","SRONE","SR One Consultancy","SRONE Consultancy"],
    "url":"https://sroneconsultancy.com/",
    "logo":{"@type":"ImageObject","url":"https://sroneconsultancy.com/srone-logo.svg"},
    "image":"https://sroneconsultancy.com/og-image.png",
@@ -73,6 +73,7 @@
    "@id":"https://sroneconsultancy.com/#website",
    "url":"https://sroneconsultancy.com/",
    "name":"SR-ONE Consultancy",
+   "alternateName":["SR-ONE","SR ONE","SR One","SRONE","SR One Consultancy","SRONE Consultancy"],
    "inLanguage":"en",
    "publisher":{"@id":"https://sroneconsultancy.com/#organization"}},
   {"@type":"ProfessionalService",
@@ -426,7 +427,7 @@
     <div class="section-head reveal">
       <span class="section-eyebrow">Proof</span>
       <h2>What this looks like in practice</h2>
-      <p>Illustrative demo content — shown here to explain the type of outcomes our services are designed to support.</p>
+      <p>Two data migration case studies, plus illustrative examples. Anything marked "Demo" is sample content that shows the type of outcome a service is designed to support.</p>
     </div>
 
     <div class="tab-switch reveal" data-tab-group="proof">
@@ -436,6 +437,32 @@
 
     <div class="tab-panel active reveal" data-tab-group="proof" data-tab-panel="results">
       <div class="case-grid">
+        <div class="case-card">
+          <span class="demo-flag case-flag">Case Study</span>
+          <h3><a href="tableau-to-power-bi-migration/">Tableau to Power BI Migration With ChatGPT</a></h3>
+          <p>Converted Tableau dashboards to Power BI, using ChatGPT-powered AI to draft the DAX and a BI developer to test it.</p>
+          <div class="case-metric">
+            <span class="metric-num">80–90%</span>
+            <span class="metric-label">Ready after AI conversion</span>
+          </div>
+          <div class="case-links">
+            <a href="tableau-to-power-bi-migration/">Read the case study</a>
+            <a href="#contact">Get a demo</a>
+          </div>
+        </div>
+        <div class="case-card">
+          <span class="demo-flag case-flag">Case Study</span>
+          <h3><a href="alteryx-to-fabric-pyspark-migration/">Alteryx to Microsoft Fabric Migration With Claude</a></h3>
+          <p>Rebuilt Alteryx workflows as PySpark on Microsoft Fabric with Claude-powered AI, then reconciled the output.</p>
+          <div class="case-metric">
+            <span class="metric-num">100%</span>
+            <span class="metric-label">Ready-to-run code at handover</span>
+          </div>
+          <div class="case-links">
+            <a href="alteryx-to-fabric-pyspark-migration/">Read the case study</a>
+            <a href="#contact">Get a demo</a>
+          </div>
+        </div>
         <div class="case-card">
           <span class="demo-flag">Demo Case Study</span>
           <h3>Digital Growth Transformation</h3>
