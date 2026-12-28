@@ -794,7 +794,7 @@ TEMPLATE = """<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=6">
+<link rel="stylesheet" href="../style.css?v=7">
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -1010,7 +1010,7 @@ CASE_TEMPLATE = _HEAD.replace('content="website"', 'content="article"').replace(
     <h1>%(h1)s</h1>
     <p class="svc-lead">%(intro)s</p>
     <div class="hero-actions">
-      <a href="../#contact" class="btn btn-primary cs-demo">Get a Demo</a>
+      <a href="../#contact" class="btn btn-primary">Get a Demo</a>
       <a href="#how" class="btn btn-outline">See How It Works</a>
     </div>
   </div>
@@ -1094,7 +1094,7 @@ CASE_TEMPLATE = _HEAD.replace('content="website"', 'content="article"').replace(
     <h2>%(cta_h2)s</h2>
     <p>%(cta_p)s</p>
     <div class="hero-actions">
-      <a href="../#contact" class="btn btn-primary cs-demo">Get a Demo</a>
+      <a href="../#contact" class="btn btn-primary">Get a Demo</a>
     </div>
   </div>
 </section>

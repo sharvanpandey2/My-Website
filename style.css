@@ -820,8 +820,9 @@ section { padding: var(--section-pad) 0; position: relative; }
 .svc-crosslinks a:hover { border-color: var(--secondary); color: var(--secondary); }
 
 /* Case study pages: fact strip, numbered steps, before/after table. */
-.btn.cs-demo { background: var(--accent); border-color: var(--accent); color: var(--primary); }
-.btn.cs-demo:hover { background: var(--accent-dark); border-color: var(--accent-dark); }
+/* Dark hero and closing band: amber button, as in .hero, so it is not navy on navy. */
+.svc-hero .btn-primary, .svc-cta .btn-primary { background: var(--accent); color: var(--primary); }
+.svc-hero .btn-primary:hover, .svc-cta .btn-primary:hover { background: var(--accent-dark); box-shadow: var(--shadow-glow); }
 .cs-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin: 0 0 2.4rem; padding: 1.1rem 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
 .cs-facts dt { font-size: 0.8rem; color: var(--text-muted); }
 .cs-facts dd { margin: 0.15rem 0 0; font-family: var(--font-display); font-weight: 600; }
