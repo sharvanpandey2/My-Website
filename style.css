@@ -331,6 +331,8 @@ section { padding: var(--section-pad) 0; position: relative; }
 /* Two wide columns: titles fit on one line and the opened card's tags wrap
    into neat rows instead of a tall one-per-line stack. */
 .services-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.1rem; align-items: start; }
+/* An odd last card spans the row, so five services leave no empty slot. */
+.services-grid > .service-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
 
 .service-card {
   background: var(--surface);
